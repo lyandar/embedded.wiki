@@ -1,4 +1,4 @@
-#### Welcome to the embedded wiki! This repo contains an embedded project called the Smart Aquarium. The following are the images of the project.
+#### This repo contains an embedded project called the Smart Aquarium. The following are the images of the project.
 
 # Smart Aquarium
 ![smart_aqr_expo](https://user-images.githubusercontent.com/115424639/215657558-ab3480dc-ce23-4402-a9cd-58a707b493af.jpeg)
